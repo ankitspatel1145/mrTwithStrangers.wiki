@@ -1,3 +1,5 @@
+# HTML
+* GET / StaticPagesController#root - will return homepage/html page
 # users 
 * GET /api/users - returns your own user info page
 * POST /api/users - sign up
