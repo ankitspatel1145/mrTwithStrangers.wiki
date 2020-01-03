@@ -23,3 +23,9 @@
   * EventShow
 * /events/:eventId/edit
   * EventForm
+* /about
+  * AboutShow
+* /hosting
+  * HostingShow
+
+
