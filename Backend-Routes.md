@@ -12,3 +12,7 @@
 * POST /api/events - creates an event
 * PATCH /api/events/:id - edit a event
 * DELETE /api/events/:id - remove a event
+# hosting
+* GET /api/hosting - returns info page about how to become a host
+# about
+* GET /api/about - return info page about website
