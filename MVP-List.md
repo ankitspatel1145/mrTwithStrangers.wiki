@@ -24,10 +24,4 @@ Bonus: Suggestions based on event details and user profiles
     * User can see events they are attending
     * hosts can see events they are hosting
 
-Events (1.5 days)
-    * Users can create new events if they are approved hosts
-    * Users can see number of people attending event
-    * Users can view list of events
-
-
-A production README 
+7. Production README 
