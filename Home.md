@@ -1,3 +1,10 @@
-# Welcome to the KitsUntitledFullStackProject wiki!
+#  Welcome to the KitsUntitledFullStackProject wiki!
 
-## It has information and stuff I guess?
+Live Link goes here
+
+## Design Documents:
+* MVP List
+* Schema
+* Sample State
+* Frontend Routes and Components
+* Backend Routes
