@@ -31,4 +31,8 @@
 * host_id references the `users` table
 
 Attendees Join Table
-
+| Column name     | Data Type       | details |
+| -------------   |:-------------:| -----|
+| `id`            | integer       | not null, primary key |
+| `event_id`      | integer       | not null, primary key, indexed |
+| `user_id`       | integer       | not null, primary key, indexed |
