@@ -30,3 +30,5 @@
 
 * host_id references the `users` table
 
+Attendees Join Table
+
