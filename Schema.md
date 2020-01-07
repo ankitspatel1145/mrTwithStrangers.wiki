@@ -9,7 +9,7 @@
 | `email`         | string       | not null, unique|
 | `phone_number`  | string       | not null, unique|
 | `description`   | text         | not null|
-| `is_host`       | Boolean      | not null,indexed|
+| `can_host`       | Boolean      | not null,indexed|
 | `session_token` | string       | not null,indexed, unique|
 | `password_digest` | string      | not null|
 
