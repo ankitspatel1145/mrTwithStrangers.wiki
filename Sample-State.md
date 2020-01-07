@@ -1,4 +1,4 @@
-
+```js
    {
   entities: {
     events: {
@@ -38,3 +38,5 @@
     login: ["Incorrect username/password combination"],
       },
   session: { currentUserId: 2 }
+}
+```
