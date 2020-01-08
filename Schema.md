@@ -30,7 +30,7 @@
 
 * host_id references the `users` table
 
-Attendees Join Table
+# Attendees Join Table
 | Column name     | Data Type       | details |
 | -------------   |:-------------:| -----|
 | `id`            | integer       | not null, primary key |
