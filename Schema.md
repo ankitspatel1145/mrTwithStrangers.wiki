@@ -3,12 +3,9 @@
 | Column name | Data Type       | details |
 | -------------   |:-------------:| -----|
 | `id`            | integer      | not null, primary key |
-| `Username`      | string       | not null, unique, indexed |
 | `first_name`    | string       | not null|
-| `last_name`     | string       | not null|
 | `email`         | string       | not null, unique|
-| `phone_number`  | string       | not null, unique|
-| `description`   | text         | not null|
+| `city`         | string       | not null|
 | `can_host`       | Boolean      | not null,indexed|
 | `session_token` | string       | not null,indexed, unique|
 | `password_digest` | string      | not null|
