@@ -31,5 +31,5 @@
 | Column name     | Data Type       | details |
 | -------------   |:-------------:| -----|
 | `id`            | integer       | not null, primary key |
-| `event_id`      | integer       | not null, primary key, indexed |
-| `user_id`       | integer       | not null, primary key, indexed |
+| `event_id`      | integer       | not null, foreign key, indexed |
+| `user_id`       | integer       | not null, foreign key, indexed |
