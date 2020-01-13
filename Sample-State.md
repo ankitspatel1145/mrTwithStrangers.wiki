@@ -15,7 +15,7 @@
       2: {
         id: 2,
         host_id: 2,
-        date: 02/02.2020,
+        date: 02/02/2020,
         city: "San Jose",
         state: "California",
         event_description: "drinking stuff"
