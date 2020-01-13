@@ -17,13 +17,12 @@
 | Column name | Data Type       | details |
 | -------------   |:-------------:| -----|
 | `id`            | integer       | not null, primary key |
-| `host_id`       | integer       | not null, indexed |
+| `host_id`       | integer       | not null, indexed, foreign key |
 | `date`          | date          | not null, indexed|
 | `city`          | string        | not null, indexed|
 | `state`         | string        | not null, indexed|
 | `address`       | string        | not null, indexed|
-| `attendee_id`   | integer       | not null|
-| `event_description`| string     | not null|
+| `description`| string     | not null|
 
 * host_id references the `users` table
 
