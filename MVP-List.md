@@ -10,7 +10,7 @@ Bonus: Suggestions based on event details and user profiles
 2. New account creation, login, and guest/demo login (, 2.5 days)
     * Users can sign up, sign in, log out
     * Users can use a demo login to try the site
-    * Users can't use certain features without logging in (creating chirps & likes)
+    * Users can't use certain features without logging in (Joining event)
 3. Choose City
     * View list of available cities
     * View list of events in each city
