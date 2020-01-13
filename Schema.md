@@ -22,6 +22,8 @@
 | `city`          | string        | not null, indexed|
 | `state`         | string        | not null, indexed|
 | `address`       | string        | not null, indexed|
+| `time`          | time        | not null, indexed|
+| `spots`         | integer       | not null, indexed|
 | `description`| string     | not null|
 
 * host_id references the `users` table
