@@ -18,7 +18,7 @@ Bonus: Suggestions based on event details and user profiles
     * If user is approved host, they can make an event
 5. Join Event 
     * If the event is not full, user will be placed on attendee list
-    * If event is full, User is placed on wait list
+   
 6. Dashboard
     * User can see events they are attending
     * hosts can see events they are hosting
