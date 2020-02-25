@@ -16,7 +16,6 @@ Bonus: Suggestions based on event details and user profiles
     * View list of events in each city
 4. Host Event
     * If user is approved host, they can make an event
-    * If user is not approved, they can apply to be approved host
 5. Join Event 
     * If the event is not full, user will be placed on attendee list
     * If event is full, User is placed on wait list
